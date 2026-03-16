@@ -1,0 +1,76 @@
+header {
+  
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  min-height: 100vh;  
+
+
+  background-image: url("../assets/Background_Intro.png"); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+}
+
+.Perfil {
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 80px;            
+  padding: 4rem 1.5rem;  
+  max-width: 720px;       
+  text-align: center;     
+
+}
+
+.destaque {
+  color: var(--red);  
+}
+
+.Top {
+  display: flex;
+  flex-direction: column;  
+  align-items: center;     
+  gap: 56px;               
+  
+}
+
+.Linguagens img {
+  width: 20px;
+  height: 20px;
+}
+
+
+.Linguagens span {
+  display: flex;
+  align-items: center; 
+  gap: 8px;            
+  
+  background-color: var(--base-gray-400); 
+  border-radius: 20px;  
+  padding: 8px 16px;    
+  white-space: nowrap;   
+
+  font:var(--text-md);
+  color: var(--base-gray-100);
+  
+}
+
+.icon-red {
+  filter: invert(0.6) sepia(1) saturate(4) hue-rotate(-50deg) brightness();
+}
+
+.icon-blue {
+  filter: invert(0.45) sepia(1) saturate(3.5) hue-rotate(180deg) brightness(1);
+}
+
+.icon-yellow {
+  filter: invert(0.2) sepia(1) saturate(4) hue-rotate(-8deg) brightness(1.1);
+}
+
+.icon-green {
+  filter: invert(0.35) sepia(1) saturate(3) hue-rotate(110deg) brightness(1.05);
+}
+

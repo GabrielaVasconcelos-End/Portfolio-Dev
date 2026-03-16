@@ -18,18 +18,43 @@
   --base-gray-500:#16181D;
   --base-gray-600:#0D0E11;
   --font-family: 'Asap', 'Inconsolata','Maven Pro', sans-serif;
+  --font-inconsolata: 'Inconsolata', sans-serif;
+  --font-Marven:'Maven Pro', sans-serif;
 
   --title-lg: 700 56px/120% var(--font-family);
   --title-md: 700 24px/120% var(--font-family);
   --title-sm: 700 16px/120% var(--font-family);
 
-  --subtitle: 400 20px/120% var(--font-family);
-
-  --text-md: 400 16px/140% var(--font-family);
-  --text-sm: 400 14px/140% var(--font-family);
+  --subtitle: 400 20px/120% var(--font-inconsolata);
+  
+  --text-md: 400 16px/140% var(--font-Marven);
+  --text-sm: 400 14px/140% var(--font-Marven);
 
 }
 
 body {
   background-color: var(--base-gray-500);
+}
+
+h1{
+  font: var(--title-lg);
+  color: var(--base-gray-100);
+}
+
+.subtitle {
+  font: var(--subtitle);
+  color: var(--base-gray-100);
+}
+
+p{
+  font: var(--text-sm);
+  color: var(--base-gray-300);
+}
+
+
+.Linguagens {
+  display: flex;       
+  gap: 16px;            
+  flex-wrap: nowrap;      
+  justify-content: center; 
 }
