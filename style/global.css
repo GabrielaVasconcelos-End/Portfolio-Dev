@@ -51,6 +51,15 @@ p{
   color: var(--base-gray-300);
 }
 
+h2 {
+  font: var(--title-md);
+  color: var(--base-gray-100);
+}
+
+h3 {
+  font: var(--title-sm);
+  color: var(--base-gray-100);
+}
 
 .Linguagens {
   display: flex;       
