@@ -1,0 +1,45 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);  /* 3 colunas iguais */
+  gap: 24px;                               /* espaço entre cards */
+  width: 100%;
+  margin-top: 56px;
+}
+
+#projetos {
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+  overflow: hidden;  /* garante que a imagem não saia da borda arredondada */
+  background-color: var(--base-gray-400);  /* fundo cinza */
+  padding: 12px;  /* ← Adicione isto para criar a moldura */
+  
+}
+
+
+#projetos img {
+  width: 100%;          /* ← Mude de 306px para 100% */
+  height: 156px;
+  object-fit: cover;  /* preenchhe sem distorcer */
+  border-radius: 8px; 
+}
+
+#projetos figcaption {
+  background-color: var(--base-gray-400);  /* fundo cinza atrás do texto */
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#projetos h2 {
+  margin: 0;
+  font: var(--title-sm);
+  color: var(--base-gray-100);
+}
+
+#projetos p {
+  margin: 0;
+  font: var(--text-sm);
+}
+

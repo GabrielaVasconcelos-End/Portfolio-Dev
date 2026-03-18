@@ -27,6 +27,7 @@ header {
 
 .destaque {
   color: var(--red);  
+  font: var(--subtitle);
 }
 
 .Top {
@@ -73,4 +74,9 @@ header {
 .icon-green {
   filter: invert(0.35) sepia(1) saturate(3) hue-rotate(110deg) brightness(1.05);
 }
-
+.scroll-down {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 97px;
+}
