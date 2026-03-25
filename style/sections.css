@@ -43,3 +43,53 @@
   font: var(--text-sm);
 }
 
+.services {
+  width: 100%;
+  margin-top: 120px;
+  padding: 88px 120px;
+  background-color: var(--base-gray-600);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 56px;
+}
+
+.services-header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.services-grid {
+  width: 100%;
+  max-width: 888px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.service-card {
+  border: 1px solid var(--base-gray-400);
+  border-radius: 12px;
+  padding: 20px;
+  background-color: transparent;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.service-card img {
+  width: 48px;
+  height: 48px;
+}
+
+.service-card h4 {
+  font: var(--title-sm);
+  color: var(--base-gray-100);
+}
+
+.service-card p {
+  font: var(--text-sm);
+  color: var(--base-gray-300);
+}
