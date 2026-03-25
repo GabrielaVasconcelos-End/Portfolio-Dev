@@ -1,7 +1,7 @@
 .grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);  /* 3 colunas iguais */
-  gap: 24px;                               /* espaço entre cards */
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 24px;                               
   width: 100%;
   margin-top: 56px;
 }
@@ -10,9 +10,9 @@
   display: flex;
   flex-direction: column;
   border-radius: 12px;
-  overflow: hidden;  /* garante que a imagem não saia da borda arredondada */
-  background-color: var(--base-gray-400);  /* fundo cinza */
-  padding: 12px;  /* ← Adicione isto para criar a moldura */
+  overflow: hidden; 
+  background-color: var(--base-gray-400);  
+  padding: 12px;  
   transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
   border: 1.5px solid transparent;
 }
@@ -24,9 +24,9 @@
 }
 
 #projetos img {
-  width: 100%;          /* ← Mude de 306px para 100% */
+  width: 100%;          
   height: 156px;
-  object-fit: cover;  /* preenchhe sem distorcer */
+  object-fit: cover;  
   border-radius: 8px; 
   transition: transform 0.35s ease;
 }
@@ -36,8 +36,7 @@
 }
 
 #projetos figcaption {
-  background-color: var(--base-gray-400);  /* fundo cinza atrás do texto */
-  padding: 12px;
+  background-color: var(--base-gray-400);  
   display: flex;
   flex-direction: column;
   gap: 12px;
